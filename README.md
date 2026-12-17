@@ -2,6 +2,8 @@
 
 **Her mother has zero crypto. The money still arrives.**
 
+**Demo video (84 seconds, narrated):** [media/titippulang-demo-vo.mp4](media/titippulang-demo-vo.mp4)
+
 Sari works abroad, like millions of Indonesian migrant workers (TKI). Her mother,
 Ibu Lastri, has a phone, no wallet balance, and no patience for gas fees. Every
 crypto remittance demo quietly assumes the recipient already has an account, a
