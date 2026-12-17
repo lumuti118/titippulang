@@ -1,0 +1,19 @@
+{
+  "name": "titippulang",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-click remittance claims for Indonesian migrant-worker families on Stellar: claimable balances, sponsored reserves, fee-bump.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "prove": "node scripts/prove.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

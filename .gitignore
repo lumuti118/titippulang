@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.env
+.env.*
+testnet-keys.json
+.DS_Store
+RULES.md
