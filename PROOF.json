@@ -1,0 +1,193 @@
+{
+  "generatedAt": "2026-12-17T10:23:31.195Z",
+  "network": "Stellar testnet",
+  "asset": {
+    "code": "dUSDC",
+    "issuer": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+    "note": "Demo dollar issued by a throwaway testnet issuer. NOT real USDC, no value."
+  },
+  "accounts": {
+    "issuer": {
+      "address": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+      "explorer": "https://stellar.expert/explorer/testnet/account/GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2"
+    },
+    "sender": {
+      "address": "GCQC2IFBFLLMBRGC5ITLZ3KCVXDHAWUZTNMHMMFWYVPA6ZFHLM5TRVXZ",
+      "explorer": "https://stellar.expert/explorer/testnet/account/GCQC2IFBFLLMBRGC5ITLZ3KCVXDHAWUZTNMHMMFWYVPA6ZFHLM5TRVXZ"
+    },
+    "relayer": {
+      "address": "GDFWTUYMMVZXTE2H3G66MTGNHMI4JRDYELPP3JAHGF5MTLI2HMFUMSKE",
+      "explorer": "https://stellar.expert/explorer/testnet/account/GDFWTUYMMVZXTE2H3G66MTGNHMI4JRDYELPP3JAHGF5MTLI2HMFUMSKE"
+    },
+    "recipient": {
+      "address": "GBN5GRMUEXVWPNY6PM2DBYML5QNFZPUJFRXEUXBP6EXHVR77WDWMN6UF",
+      "explorer": "https://stellar.expert/explorer/testnet/account/GBN5GRMUEXVWPNY6PM2DBYML5QNFZPUJFRXEUXBP6EXHVR77WDWMN6UF"
+    }
+  },
+  "recipientExistedBeforeSend": false,
+  "remittance": {
+    "amount": "150.0000000",
+    "balanceId": "00000000e846ca34f59303a6e325429549bcf8f0f682cf0ceae2c54661d0c625bfbaadaa",
+    "deadlineUnix": 1798107459,
+    "windowSeconds": 604800,
+    "receiptHash": "28d81e9f7662a5446c995487b97a8a28db389b8a04ff7e2a6ceb9bd32bd8888d",
+    "receiptNonce": "a5a06046f02dd9010daba8586d328fb0",
+    "tx": {
+      "ok": true,
+      "hash": "92ad0fe35c5d007a56da1985298e7299e97b9986a9feca2f0afb2d69f5b0ceb7",
+      "feeCharged": "100",
+      "resultXdr": "AAAAAAAAAGQAAAAAAAAAAQAAAAAAAAAOAAAAAAAAAADoRso09ZMDpuMlQpVJvPjw9oLPDOrixUZh0MYlv7qtqgAAAAA=",
+      "createdAt": "2026-12-17T10:18:04Z",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/92ad0fe35c5d007a56da1985298e7299e97b9986a9feca2f0afb2d69f5b0ceb7"
+    }
+  },
+  "onboarding": {
+    "tx": {
+      "ok": true,
+      "hash": "6c3e0f7c6f5d662348fa39a5e59346275091a86acfffb43925dec3757c17c47e",
+      "feeCharged": "400",
+      "resultXdr": "AAAAAAAAAZAAAAAAAAAABAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAARAAAAAAAAAAA=",
+      "createdAt": "2026-12-17T10:18:29Z",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/6c3e0f7c6f5d662348fa39a5e59346275091a86acfffb43925dec3757c17c47e"
+    },
+    "recipientBalancesAfter": [
+      {
+        "asset": "dUSDC",
+        "issuer": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+        "balance": "0.0000000",
+        "sponsor": "GDFWTUYMMVZXTE2H3G66MTGNHMI4JRDYELPP3JAHGF5MTLI2HMFUMSKE"
+      },
+      {
+        "asset": "XLM",
+        "issuer": null,
+        "balance": "0.0000000",
+        "sponsor": null
+      }
+    ]
+  },
+  "claim": {
+    "tx": {
+      "ok": true,
+      "hash": "e5cd437198d7f7f28c9942b6d46752fb042ba3e624d7b7f6aa7d1aa8953be988",
+      "feeCharged": "200",
+      "resultXdr": "AAAAAAAAAMgAAAABbu7+VadQymbExAzmNqdkNUfOo0XWWCra4RoG+Q0GmCYAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA8AAAAAAAAAAAAAAAA=",
+      "createdAt": "2026-12-17T10:18:49Z",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/e5cd437198d7f7f28c9942b6d46752fb042ba3e624d7b7f6aa7d1aa8953be988"
+    },
+    "recipientBalancesAfter": [
+      {
+        "asset": "dUSDC",
+        "issuer": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+        "balance": "150.0000000",
+        "sponsor": "GDFWTUYMMVZXTE2H3G66MTGNHMI4JRDYELPP3JAHGF5MTLI2HMFUMSKE"
+      },
+      {
+        "asset": "XLM",
+        "issuer": null,
+        "balance": "0.0000000",
+        "sponsor": null
+      }
+    ]
+  },
+  "doubleClaim": {
+    "ok": false,
+    "hash": "a93919e70756d570aa2e1152972893e8a25f8f1adfb876533cdc10effb3d7f3e",
+    "feeCharged": "200",
+    "resultCodes": [
+      "tx_fee_bump_inner_failed",
+      "tx_failed",
+      "claim_claimable_balance",
+      "does_not_exist"
+    ],
+    "resultXdr": "AAAAAAAAAMj////zwcA72J3iKYcR0sdLtez4A3vbUKmJmvTTH/LALrhTp/MAAAAAAAAAAP////8AAAABAAAAAAAAAA//////AAAAAAAAAAA=",
+    "createdAt": "2026-12-17T10:19:09Z",
+    "explorer": "https://stellar.expert/explorer/testnet/tx/a93919e70756d570aa2e1152972893e8a25f8f1adfb876533cdc10effb3d7f3e"
+  },
+  "forgotten": {
+    "amount": "25.0000000",
+    "balanceId": "000000000236de13af8db113c351b1daa29835db2aa76d03e1049cbe48eba45251c1ae92",
+    "deadlineUnix": 1797502959,
+    "windowSeconds": 210,
+    "receiptHash": "f4421cb68d03231424cf925b8ce4f6d96a216c7d08102b96b464fa2b5cbbcaa4",
+    "tx": {
+      "ok": true,
+      "hash": "fbf7fc6aaf29da2744454f5e412a1ff50778f6f489cab08fd05719d58a3afe19",
+      "feeCharged": "100",
+      "resultXdr": "AAAAAAAAAGQAAAAAAAAAAQAAAAAAAAAOAAAAAAAAAAACNt4Tr42xE8NRsdqimDXbKqdtA+EEnL5I66RSUcGukgAAAAA=",
+      "createdAt": "2026-12-17T10:19:29Z",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/fbf7fc6aaf29da2744454f5e412a1ff50778f6f489cab08fd05719d58a3afe19"
+    }
+  },
+  "earlyReclaim": {
+    "ok": false,
+    "hash": "8d76714a0910573c81af01a055ae2bcf58d9c1c1c8d5bc9b2c6ea49dc00aefb9",
+    "feeCharged": "100",
+    "resultCodes": [
+      "tx_failed",
+      "claim_claimable_balance",
+      "cannot_claim"
+    ],
+    "resultXdr": "AAAAAAAAAGT/////AAAAAQAAAAAAAAAP/////gAAAAA=",
+    "createdAt": "2026-12-17T10:19:49Z",
+    "explorer": "https://stellar.expert/explorer/testnet/tx/8d76714a0910573c81af01a055ae2bcf58d9c1c1c8d5bc9b2c6ea49dc00aefb9"
+  },
+  "lateClaim": {
+    "ok": false,
+    "hash": "d2b9e3c9d027ee854dfea0c4b88380ac80fa96697b8de2e85b3234d7a48363fb",
+    "feeCharged": "200",
+    "resultCodes": [
+      "tx_fee_bump_inner_failed",
+      "tx_failed",
+      "claim_claimable_balance",
+      "cannot_claim"
+    ],
+    "resultXdr": "AAAAAAAAAMj////zw49vBBsy8ElsNrp5o4T13qFtAhCgDAotLUXpJCPfpq8AAAAAAAAAAP////8AAAABAAAAAAAAAA/////+AAAAAAAAAAA=",
+    "createdAt": "2026-12-17T10:23:09Z",
+    "explorer": "https://stellar.expert/explorer/testnet/tx/d2b9e3c9d027ee854dfea0c4b88380ac80fa96697b8de2e85b3234d7a48363fb"
+  },
+  "reclaim": {
+    "ok": true,
+    "hash": "c011bed1b80c43a965f31a4871a3f6f166213b726eadafb31606f317ed805ac6",
+    "feeCharged": "100",
+    "resultXdr": "AAAAAAAAAGQAAAAAAAAAAQAAAAAAAAAPAAAAAAAAAAA=",
+    "createdAt": "2026-12-17T10:23:29Z",
+    "explorer": "https://stellar.expert/explorer/testnet/tx/c011bed1b80c43a965f31a4871a3f6f166213b726eadafb31606f317ed805ac6"
+  },
+  "finalBalances": {
+    "recipient": [
+      {
+        "asset": "dUSDC",
+        "issuer": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+        "balance": "150.0000000",
+        "sponsor": "GDFWTUYMMVZXTE2H3G66MTGNHMI4JRDYELPP3JAHGF5MTLI2HMFUMSKE"
+      },
+      {
+        "asset": "XLM",
+        "issuer": null,
+        "balance": "0.0000000",
+        "sponsor": null
+      }
+    ],
+    "sender": [
+      {
+        "asset": "dUSDC",
+        "issuer": "GDGX7EHXXY6M7P6GTDXP52NYS3MTFTS6HMTQBK5EFJAR567RJR4EBXV2",
+        "balance": "850.0000000",
+        "sponsor": null
+      },
+      {
+        "asset": "XLM",
+        "issuer": null,
+        "balance": "9999.9999500",
+        "sponsor": null
+      }
+    ]
+  },
+  "happyPathFeesStroops": [
+    100,
+    400,
+    200
+  ],
+  "happyPathFeesXlm": "0.0000700",
+  "recipientPaidXlm": "0"
+}
